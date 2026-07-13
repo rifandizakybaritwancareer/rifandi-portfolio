@@ -1,0 +1,146 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "portfolio": "My Portfolio"
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "name": "Rifandi Zaky Baritwan",
+    "title": "Front-End Developer",
+    "description": "Building responsive, modern, and high-performance web applications with clean code and user-centric design.",
+    "button": {
+      "contact": "Contact Me",
+      "resume": "View Resume"
+    }
+  },
+  "about": {
+    "title": "About Me",
+    "summary": "Professional Summary",
+    "description1": "I am a Computer Engineering graduate from Nahdlatul Ulama University of Yogyakarta with a GPA of 3.57/4.00.",
+    "description2": "I specialize in Front-End Development and Web Development, focusing on building responsive, accessible, and user-friendly web applications.",
+    "description3": "I have experience developing websites using Laravel, React, JavaScript, Tailwind CSS, Bootstrap, MySQL, REST API, and modern UI implementation.",
+    "description4": "I enjoy transforming UI/UX designs into responsive and maintainable web applications while following clean code principles. I am passionate about continuous learning, teamwork, and solving real-world problems through technology.",
+    "highlights": {
+      "degree": "Bachelor of Computer Engineering",
+      "degreeValue": "2021 – 2025",
+      "gpa": "GPA",
+      "gpaValue": "3.57 / 4.00",
+      "university": "University",
+      "universityValue": "Nahdlatul Ulama University of Yogyakarta",
+      "focus": "Focus",
+      "focusValue": "Front-End Development"
+    }
+  },
+  "skills": {
+    "title": "Skills",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "uiux": "UI/UX",
+    "tools": "Tools",
+    "softSkills": "Soft Skills"
+  },
+  "projects": {
+    "title": "Projects",
+    "viewProject": "View Project",
+    "viewDetails": "View Details",
+    "github": "GitHub",
+    "demo": "Demo",
+    "viewOnGithub": "View on GitHub",
+    "liveDemo": "Live Demo",
+    "technologies": "Technologies",
+    "features": "Features",
+    "challenges": "Challenges",
+    "solutions": "Solutions",
+    "responsibilities": "Responsibilities"
+  },
+  "experience": {
+    "title": "Experience",
+    "items": [
+      {
+        "title": "Laravel Website Developer",
+        "company": "Politeknik ATK Yogyakarta",
+        "period": "2026",
+        "description": "Developed the official website for the Leather Processing Technology Study Program. Implemented dynamic content management and responsive UI.",
+        "responsibilities": ["Developed responsive web interfaces.", "Built dynamic CMS.", "Integrated academic content.", "Optimized administrator workflow."]
+      },
+      {
+        "title": "Laravel Website Developer",
+        "company": "Desa Wisata Jamu Kiringan",
+        "period": "2025",
+        "description": "Built a tourism village website with gallery, UMKM profiles, and content management.",
+        "responsibilities": ["Developed tourism website.", "Implemented responsive UI.", "Built information management modules."]
+      },
+      {
+        "title": "Surveyor",
+        "company": "CV Madani Callysta Saibuyun",
+        "period": "2024",
+        "description": "Collected household electricity access data, conducted interviews, verified field data, and prepared reports.",
+        "responsibilities": ["Collected household electricity access data.", "Conducted interviews.", "Verified field data.", "Prepared reports."]
+      }
+    ]
+  },
+  "organization": {
+    "title": "Organization",
+    "items": [
+      {
+        "title": "Member",
+        "organization": "HIMAKOM Computer Engineering Student Association",
+        "period": "2021 – 2024",
+        "description": "Participated in committee activities, supported seminars and workshops, collaborated in academic events, and worked as part of event organizing teams.",
+        "responsibilities": ["Participated in committee activities.", "Supported seminars and workshops.", "Collaborated in academic events.", "Worked as part of event organizing teams."]
+      }
+    ]
+  },
+  "certificates": {
+    "title": "Certificates",
+    "items": [
+      {
+        "title": "MagangHub Internship Certificate",
+        "issuer": "MagangHub",
+        "year": "2026",
+        "description": "Successfully completed the MagangHub internship program, gaining practical experience in software development, teamwork, and professional workflows."
+      },
+      {
+        "title": "International Guest Lecture",
+        "issuer": "Universitas Nahdlatul Ulama Yogyakarta",
+        "year": "2024",
+        "description": "Attended the International Guest Lecture on Electric Vehicles and Smart Grid technologies organized by Universitas Nahdlatul Ulama Yogyakarta."
+      },
+      {
+        "title": "RTMBL Surveyor Training Certificate",
+        "issuer": "Dinas PUPESDM",
+        "year": "2024",
+        "description": "Successfully completed RTMBL Surveyor Training organized by Dinas PUPESDM, focusing on field surveying, infrastructure data collection, measurement techniques, and reporting."
+      },
+      {
+        "title": "LABSOS Batch 6 Training Certificate",
+        "issuer": "Universitas Nahdlatul Ulama Yogyakarta",
+        "year": "2024",
+        "description": "Successfully participated in LABSOS Batch 6 leadership and organizational development training."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Get In Touch",
+    "subtitle": "Let's Work Together",
+    "form": {
+      "name": "Your Name",
+      "email": "Your Email",
+      "message": "Your Message",
+      "send": "Send Message",
+      "success": "Message sent successfully!"
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Rifandi Zaky Baritwan. All rights reserved."
+  },
+  "language": {
+    "label": "Language",
+    "id": "Bahasa Indonesia",
+    "en": "English"
+  }
+}

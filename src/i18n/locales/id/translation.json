@@ -1,0 +1,146 @@
+{
+  "navbar": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "projects": "Proyek",
+    "experience": "Pengalaman",
+    "contact": "Kontak",
+    "portfolio": "Portofolio Saya"
+  },
+  "hero": {
+    "greeting": "Halo, Saya",
+    "name": "Rifandi Zaky Baritwan",
+    "title": "Front-End Developer",
+    "description": "Membangun aplikasi web responsif, modern, dan berkinerja tinggi dengan kode bersih dan desain berfokus pengguna.",
+    "button": {
+      "contact": "Hubungi Saya",
+      "resume": "Lihat CV"
+    }
+  },
+  "about": {
+    "title": "Tentang Saya",
+    "summary": "Ringkasan Profesional",
+    "description1": "Saya adalah lulusan Teknik Komputer dari Universitas Nahdlatul Ulama Yogyakarta dengan IPK 3.57/4.00.",
+    "description2": "Saya berspesialisasi dalam Pengembangan Front-End dan Pengembangan Web, fokus pada pembuatan aplikasi web yang responsif, dapat diakses, dan ramah pengguna.",
+    "description3": "Saya memiliki pengalaman mengembangkan website menggunakan Laravel, React, JavaScript, Tailwind CSS, Bootstrap, MySQL, REST API, dan implementasi UI modern.",
+    "description4": "Saya suka mengubah desain UI/UX menjadi aplikasi web yang responsif dan terpelihara sambil mengikuti prinsip kode bersih. Saya bersemangat tentang pembelajaran berkelanjutan, kerja tim, dan memecahkan masalah nyata melalui teknologi.",
+    "highlights": {
+      "degree": "Sarjana Teknik Komputer",
+      "degreeValue": "2021 – 2025",
+      "gpa": "IPK",
+      "gpaValue": "3.57 / 4.00",
+      "university": "Universitas",
+      "universityValue": "Universitas Nahdlatul Ulama Yogyakarta",
+      "focus": "Fokus",
+      "focusValue": "Pengembangan Front-End"
+    }
+  },
+  "skills": {
+    "title": "Keahlian",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "uiux": "UI/UX",
+    "tools": "Alat",
+    "softSkills": "Soft Skills"
+  },
+  "projects": {
+    "title": "Proyek",
+    "viewProject": "Lihat Proyek",
+    "viewDetails": "Lihat Detail",
+    "github": "GitHub",
+    "demo": "Demo",
+    "viewOnGithub": "Lihat di GitHub",
+    "liveDemo": "Demo Langsung",
+    "technologies": "Teknologi",
+    "features": "Fitur",
+    "challenges": "Tantangan",
+    "solutions": "Solusi",
+    "responsibilities": "Tanggung Jawab"
+  },
+  "experience": {
+    "title": "Pengalaman",
+    "items": [
+      {
+        "title": "Laravel Website Developer",
+        "company": "Politeknik ATK Yogyakarta",
+        "period": "2026",
+        "description": "Mengembangkan website resmi Program Studi Teknologi Pengolahan Kulit. Menerapkan manajemen konten dinamis dan UI responsif.",
+        "responsibilities": ["Mengembangkan antarmuka web responsif.", "Membangun CMS dinamis.", "Mengintegrasikan konten akademis.", "Mengoptimalkan alur kerja administrator."]
+      },
+      {
+        "title": "Laravel Website Developer",
+        "company": "Desa Wisata Jamu Kiringan",
+        "period": "2025",
+        "description": "Membangun website desa wisata dengan galeri, profil UMKM, dan manajemen konten.",
+        "responsibilities": ["Mengembangkan website wisata.", "Menerapkan UI responsif.", "Membangun modul manajemen informasi."]
+      },
+      {
+        "title": "Surveyor",
+        "company": "CV Madani Callysta Saibuyun",
+        "period": "2024",
+        "description": "Mengumpulkan data akses listrik rumah tangga, melakukan wawancara, memverifikasi data lapangan, dan menyiapkan laporan.",
+        "responsibilities": ["Mengumpulkan data akses listrik rumah tangga.", "Melakukan wawancara.", "Memverifikasi data lapangan.", "Menyiapkan laporan."]
+      }
+    ]
+  },
+  "organization": {
+    "title": "Organisasi",
+    "items": [
+      {
+        "title": "Anggota",
+        "organization": "HIMAKOM Himpunan Mahasiswa Teknik Komputer",
+        "period": "2021 – 2024",
+        "description": "Berpartisipasi dalam kegiatan kepanitiaan, mendukung seminar dan workshop, berkolaborasi dalam acara akademis, dan bekerja sebagai bagian dari tim penyelenggara acara.",
+        "responsibilities": ["Berpartisipasi dalam kegiatan kepanitiaan.", "Mendukung seminar dan workshop.", "Berkolaborasi dalam acara akademis.", "Bekerja sebagai bagian dari tim penyelenggara acara."]
+      }
+    ]
+  },
+  "certificates": {
+    "title": "Sertifikat",
+    "items": [
+      {
+        "title": "Sertifikat Magang MagangHub",
+        "issuer": "MagangHub",
+        "year": "2026",
+        "description": "Berhasil menyelesaikan program magang MagangHub, memperoleh pengalaman praktis dalam pengembangan perangkat lunak, kerja tim, dan alur kerja profesional."
+      },
+      {
+        "title": "Kuliah Tamu Internasional",
+        "issuer": "Universitas Nahdlatul Ulama Yogyakarta",
+        "year": "2024",
+        "description": "Menghadiri Kuliah Tamu Internasional tentang Kendaraan Listrik dan teknologi Smart Grid yang diselenggarakan oleh Universitas Nahdlatul Ulama Yogyakarta."
+      },
+      {
+        "title": "Sertifikat Pelatihan Surveyor RTMBL",
+        "issuer": "Dinas PUPESDM",
+        "year": "2024",
+        "description": "Berhasil menyelesaikan Pelatihan Surveyor RTMBL yang diselenggarakan oleh Dinas PUPESDM, fokus pada survei lapangan, pengumpulan data infrastruktur, teknik pengukuran, dan pelaporan."
+      },
+      {
+        "title": "Sertifikat Pelatihan LABSOS Batch 6",
+        "issuer": "Universitas Nahdlatul Ulama Yogyakarta",
+        "year": "2024",
+        "description": "Berhasil berpartisipasi dalam pelatihan kepemimpinan dan pengembangan organisasi LABSOS Batch 6."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Hubungi Saya",
+    "subtitle": "Mari Bekerja Bersama",
+    "form": {
+      "name": "Nama Anda",
+      "email": "Email Anda",
+      "message": "Pesan Anda",
+      "send": "Kirim Pesan",
+      "success": "Pesan berhasil dikirim!"
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Rifandi Zaky Baritwan. Hak cipta dilindungi."
+  },
+  "language": {
+    "label": "Bahasa",
+    "id": "Bahasa Indonesia",
+    "en": "English"
+  }
+}
