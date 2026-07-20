@@ -22,8 +22,8 @@ const Projects = () => {
       challenges: 'Creating a scalable CMS that non-technical staff can easily manage.',
       solutions: 'Implemented Laravel for admin dashboard with custom content management features.',
       responsibilities: 'Developed responsive web interfaces. Built dynamic CMS. Integrated academic content. Optimized administrator workflow.',
-      github: '#',
-      demo: '#'
+      github: 'https://github.com/rifandizakybaritwancareer/TPK_ATK_Yogyakarta'',
+      demo: 'https://tpk.politeknikatk.ac.id/'
     },
     {
       id: 2,
